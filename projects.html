@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — R Hithesh Kumar</title>
+  <meta name="description" content="Featured security and full-stack engineering projects by R Hithesh Kumar: AegisScan, StudyHive, and DineDash.">
+  <link rel="icon" href="./brand.svg" type="image/svg+xml">
+  <script>try{if(localStorage.getItem('rhk-appearance')==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./hithesh-intro.js"></script>
+  <script defer src="./main.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header id="topbar">
+    <div class="wrap head">
+      <a class="brand" href="./index.html" aria-label="R Hithesh Kumar home"><img width="34" height="34" src="./brand.svg" alt="">RHK<span>.</span></a>
+      <nav aria-label="Main navigation" id="links">
+        <a href="./index.html">Home</a>
+        <a href="./projects.html" aria-current="page">Projects</a>
+        <a href="./experience.html">Experience</a>
+        <a href="./about.html">About</a>
+        <a href="./index.html#contact">Contact</a>
+      </nav>
+      <div class="controls">
+        <button type="button" id="theme" class="iconbtn" aria-label="Switch to light mode"><i data-icon="sun"></i></button>
+        <a class="btn resume" href="R-Hithesh-Kumar-Resume.pdf" target="_blank" rel="noopener"><i data-icon="file-text"></i>Résumé</a>
+        <button type="button" class="iconbtn" id="menu" aria-controls="links" aria-label="Open menu" aria-expanded="false"><i data-icon="menu"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro" style="padding-bottom: 32px;">
+      <div class="wrap" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px;">
+        <div>
+          <div class="kicker">03 // SELECTED WORK</div>
+          <h1 style="font-size: clamp(2.2rem, 5vw, 3.6rem); margin-top: 8px; line-height: 1.02;">FEATURED<br><span style="font-style: italic; font-weight: 400;">PROJECTS</span></h1>
+        </div>
+        <p class="lead" style="max-width: 420px; margin: 0;">Practical systems spanning application security, student learning platforms, and full-stack commerce.</p>
+      </div>
+    </section>
+
+    <section class="work break" style="padding-top: 40px;">
+      <div class="wrap">
+        <div class="projects" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 28px;">
+
+          <!-- PROJECT 01 -->
+          <article class="project" data-kind="security" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="cover aegis" style="position: relative;">
+                <span style="position: absolute; top: 12px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 4px; background: #d4ff3f; color: #090b0d; font-family: monospace; font-size: 0.72rem; font-weight: 700;">PROJECT 01</span>
+                <img src="./aegis.webp" width="960" height="590" alt="AegisScan code security dashboard">
+              </div>
+              <div class="detail">
+                <div class="kicker">APPLICATION SECURITY / STATIC ANALYSIS</div>
+                <h3><button class="open-case" data-case="aegis" aria-haspopup="dialog">AegisScan — Code Review Dashboard</button></h3>
+                <p>A static code review dashboard that pairs potential security issues with exact source evidence and suggested fixes.</p>
+                <div class="tools"><span>Python</span><span>FastAPI</span><span>React</span></div>
+                <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.08);">
+                  <div style="font-family: monospace; font-size: 0.72rem; opacity: 0.65; margin-bottom: 8px;">KEY FEATURES</div>
+                  <ul style="margin: 0 0 16px 16px; line-height: 1.65; font-size: 0.9rem; opacity: 0.9;">
+                    <li>SQL injection &amp; hardcoded secret detection.</li>
+                    <li>Side-by-side source evidence viewer.</li>
+                    <li>Actionable remediation guidance.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="padding: 0 20px 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+              <button class="btn primary open-case" data-case="aegis" aria-haspopup="dialog">VIEW PROJECT ↗</button>
+              <a class="btn" href="https://github.com/Hitheshk-06" target="_blank" rel="noopener">GITHUB</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 02 -->
+          <article class="project" data-kind="web" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="cover study" style="position: relative;">
+                <span style="position: absolute; top: 12px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 4px; background: #8b5cf6; color: #ffffff; font-family: monospace; font-size: 0.72rem; font-weight: 700;">PROJECT 02</span>
+                <img src="./study.webp" width="960" height="590" alt="StudyHive collaborative platform">
+              </div>
+              <div class="detail">
+                <div class="kicker">FULL-STACK WEB PLATFORM</div>
+                <h3><button class="open-case" data-case="study" aria-haspopup="dialog">StudyHive — Student Learning Platform</button></h3>
+                <p>A student-focused educational platform designed to make academic resources accessible, collaborative, and organized.</p>
+                <div class="tools"><span>React</span><span>Node.js</span><span>Python</span><span>Gemini API</span></div>
+                <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.08);">
+                  <div style="font-family: monospace; font-size: 0.72rem; opacity: 0.65; margin-bottom: 8px;">KEY FEATURES</div>
+                  <ul style="margin: 0 0 16px 16px; line-height: 1.65; font-size: 0.9rem; opacity: 0.9;">
+                    <li>Authentication &amp; topic-based resource tagging.</li>
+                    <li>Upload/download workflows for study notes.</li>
+                    <li>Real-time collaboration &amp; LLM prompt engineering.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="padding: 0 20px 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+              <button class="btn primary open-case" data-case="study" aria-haspopup="dialog">VIEW PROJECT ↗</button>
+              <a class="btn" href="https://github.com/Hitheshk-06" target="_blank" rel="noopener">GITHUB</a>
+            </div>
+          </article>
+
+          <!-- PROJECT 03 -->
+          <article class="project" data-kind="web" style="display: flex; flex-direction: column; justify-content: space-between;">
+            <div>
+              <div class="cover dine" style="position: relative;">
+                <span style="position: absolute; top: 12px; left: 12px; z-index: 2; padding: 4px 10px; border-radius: 4px; background: #00e5ff; color: #090b0d; font-family: monospace; font-size: 0.72rem; font-weight: 700;">PROJECT 03</span>
+                <img src="./dine.webp" width="960" height="590" alt="DineDash food ordering system">
+              </div>
+              <div class="detail">
+                <div class="kicker">FULL-STACK COMMERCE</div>
+                <h3><button class="open-case" data-case="dine" aria-haspopup="dialog">DineDash — Online Food Ordering</button></h3>
+                <p>A full-stack ordering platform with a normalized (3NF) MySQL database, role-based access, and a digital wallet.</p>
+                <div class="tools"><span>MySQL</span><span>Node.js</span><span>Express.js</span><span>Tailwind CSS</span></div>
+                <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid rgba(255,255,255,0.08);">
+                  <div style="font-family: monospace; font-size: 0.72rem; opacity: 0.65; margin-bottom: 8px;">KEY FEATURES</div>
+                  <ul style="margin: 0 0 16px 16px; line-height: 1.65; font-size: 0.9rem; opacity: 0.9;">
+                    <li>Multi-payment wallet (UPI, Card, COD).</li>
+                    <li>Admin analytics dashboard &amp; role separation.</li>
+                    <li>Sub-5ms local SQL query response times.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div style="padding: 0 20px 20px; display: flex; gap: 10px; flex-wrap: wrap;">
+              <button class="btn primary open-case" data-case="dine" aria-haspopup="dialog">VIEW PROJECT ↗</button>
+              <a class="btn" href="https://github.com/Hitheshk-06" target="_blank" rel="noopener">GITHUB</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap"><span>© R Hithesh Kumar</span><a href="./index.html">Back to Home</a></footer>
+
+  <dialog id="case" aria-labelledby="case-title">
+    <div class="modal-top"><span class="kicker" id="case-subject"></span><button type="button" id="close" class="iconbtn" aria-label="Close project"><i data-icon="x"></i></button></div>
+    <div class="modal-body">
+      <h2 id="case-title"></h2><p id="case-body"></p>
+      <div class="sample"><div class="sample-head"><h3 id="sample-title"></h3><small>Sample data</small></div>
+        <div id="sample-choices" role="group" aria-label="Explore example"></div>
+        <div id="sample-detail" aria-live="polite"></div>
+      </div>
+      <h3>How it works</h3><p id="case-build"></p>
+      <div class="tools" id="case-tools"></div>
+    </div>
+  </dialog>
+</body>
+</html>
